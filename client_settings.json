@@ -1,0 +1,7 @@
+{
+    "brawlAPI" : "BBBYJKDOAM3IPIYBYMMQ",
+    "logoFile" : "logo.png",
+    "messageContent": " Leaderboard  last updated @ **{timestamp}**\n# Note:\n> If you are not on leaderboard, kindly dm <@1059540670496391359> your brawlid!",
+    "webhookURL" : "https://discord.com/api/webhooks/1368300210559783065/8kJsvNtsM16PPWOUzJK12vliQNOHxT_qMZ3oVHpb66D_4fRLpKDkbYbjdrL0L61YggI3",
+    "playersBrawlIDs" : "https://raw.githubusercontent.com/reko-beep/brawlpkplayers/refs/heads/main/players.json"
+}

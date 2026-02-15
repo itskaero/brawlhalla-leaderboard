@@ -1,0 +1,87 @@
+{
+ "data": {
+  "message": {
+   "type": 0,
+   "content": "Leaderboard  last updated @ **Friday, October 03, 2025 at 10:22 PM**\n# Note:\n> If you are not on leaderboard, kindly dm <@1059540670496391359> your brawlid!",
+   "mentions": [],
+   "mention_roles": [],
+   "attachments": [
+    {
+     "id": "1423722302184620142",
+     "filename": "leaderboard0.png",
+     "size": 387276,
+     "url": "https://cdn.discordapp.com/attachments/1367905249872056330/1423722302184620142/leaderboard0.png?ex=68e15838&is=68e006b8&hm=1334b16752c90a8a6ea14fc1323173fd99ad77bd108601eb2a962205855e89ec&",
+     "proxy_url": "https://media.discordapp.net/attachments/1367905249872056330/1423722302184620142/leaderboard0.png?ex=68e15838&is=68e006b8&hm=1334b16752c90a8a6ea14fc1323173fd99ad77bd108601eb2a962205855e89ec&",
+     "width": 1235,
+     "height": 1700,
+     "content_type": "image/png",
+     "content_scan_version": 2,
+     "placeholder": "yseBBAQPjxo1FkaGRfXpZ4Dyosm0hpeHCA==",
+     "placeholder_version": 1
+    },
+    {
+     "id": "1423722302885072896",
+     "filename": "leaderboard1.png",
+     "size": 322042,
+     "url": "https://cdn.discordapp.com/attachments/1367905249872056330/1423722302885072896/leaderboard1.png?ex=68e15838&is=68e006b8&hm=d78c854f1a4c71b782852987c78599df4a88476705f188f8bc36c0171381923a&",
+     "proxy_url": "https://media.discordapp.net/attachments/1367905249872056330/1423722302885072896/leaderboard1.png?ex=68e15838&is=68e006b8&hm=d78c854f1a4c71b782852987c78599df4a88476705f188f8bc36c0171381923a&",
+     "width": 1235,
+     "height": 1700,
+     "content_type": "image/png",
+     "content_scan_version": 2,
+     "placeholder": "yceBBAQPinpHB0h4ZeT4Z3HwsqqWt6SWCg==",
+     "placeholder_version": 1
+    },
+    {
+     "id": "1423722303316955226",
+     "filename": "leaderboard2.png",
+     "size": 109136,
+     "url": "https://cdn.discordapp.com/attachments/1367905249872056330/1423722303316955226/leaderboard2.png?ex=68e15838&is=68e006b8&hm=28874dabda5690a0d8e2bed16ff860a414fe693ebe04dfc6e6ef671888d695e5&",
+     "proxy_url": "https://media.discordapp.net/attachments/1367905249872056330/1423722303316955226/leaderboard2.png?ex=68e15838&is=68e006b8&hm=28874dabda5690a0d8e2bed16ff860a414fe693ebe04dfc6e6ef671888d695e5&",
+     "width": 1235,
+     "height": 1700,
+     "content_type": "image/png",
+     "content_scan_version": 2,
+     "placeholder": "yMeBBAQPDasHFiaJgfP4aIMw/Uq4WLhiCg==",
+     "placeholder_version": 1
+    },
+    {
+     "id": "1423722303832723516",
+     "filename": "leaderboard3.png",
+     "size": 102834,
+     "url": "https://cdn.discordapp.com/attachments/1367905249872056330/1423722303832723516/leaderboard3.png?ex=68e15838&is=68e006b8&hm=e09b070da4fa8a74086f0e770027727ba6bc205beb41c93eaa4a443c92febacf&",
+     "proxy_url": "https://media.discordapp.net/attachments/1367905249872056330/1423722303832723516/leaderboard3.png?ex=68e15838&is=68e006b8&hm=e09b070da4fa8a74086f0e770027727ba6bc205beb41c93eaa4a443c92febacf&",
+     "width": 1235,
+     "height": 1700,
+     "content_type": "image/png",
+     "content_scan_version": 2,
+     "placeholder": "yLeBBAQPOvk4J0Z2iMP4eIlQzgXWO8eWBw==",
+     "placeholder_version": 1
+    }
+   ],
+   "embeds": [],
+   "timestamp": "2025-10-03T17:24:08.879000+00:00",
+   "edited_timestamp": null,
+   "flags": 0,
+   "components": [],
+   "id": "1423722304520720487",
+   "channel_id": "1367905249872056330",
+   "author": {
+    "id": "1368300210559783065",
+    "username": "BrawlPK Leaderboard",
+    "avatar": "8900831e6ca4bd06192c29eb756f065e",
+    "discriminator": "0000",
+    "public_flags": 0,
+    "flags": 0,
+    "bot": true,
+    "global_name": null,
+    "clan": null,
+    "primary_guild": null
+   },
+   "pinned": false,
+   "mention_everyone": false,
+   "tts": false,
+   "webhook_id": "1368300210559783065"
+  }
+ }
+}
